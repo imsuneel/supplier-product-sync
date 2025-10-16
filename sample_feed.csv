@@ -1,0 +1,4 @@
+sku,name,description,cost_price,sell_price,stock,incoming_stock,supplier_code
+SKU-1001,Sample Widget A,Updated desc for A,125,155,12,3,SUPP1
+SKU-2001,New Widget C,First time product C,60,80,0,50,SUPP2
+SKU-1002,Sample Widget B,Update B,85,110,8,1,SUPP1
